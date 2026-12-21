@@ -31,7 +31,6 @@
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="play" viewBox="0 0 24 24"><path stroke-width="1" fill="currentColor" d="M6 4.7q0-2.4 2.1-1.2L21 11q1.65 1 0 2L8.1 20.5Q6 21.7 6 19.3z"/></symbol>
     <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7.7 5.5v13m8.6-13v13"/></symbol>
-    <symbol id="braces" viewBox="0 0 24 24"><path d="M8.8 3C2 3 9 12 2 12c7 0 0 9 6.8 9m6.4-18C22 3 15 12 22 12c-7 0 0 9-6.8 9" stroke-width="2.2"/></symbol>
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4" ry="9.6"/><path d="M2.5 12h19"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
@@ -112,7 +111,6 @@
           <div class="actions">
             <a class="btn" id="arxiv" data-arxiv-id="" role="link" aria-disabled="true" target="_blank" rel="noopener noreferrer">arXiv<small data-zh="待发布">Coming soon</small></a>
             <a class="btn" id="watch" href="#film"><svg><use href="#play"/></svg><span data-zh="完整视频">Video</span></a>
-            <a class="btn" href="#citation"><svg><use href="#braces"/></svg>BibTeX</a>
           </div>
         </div>
       </div>
@@ -166,8 +164,8 @@
           <div class="inset-key">
             <span data-zh="左上角为机器人视角">Robot camera in the upper left</span>
             <span class="legend">
-              <span class="target" data-zh="目标">Target</span>
-              <span class="move" data-zh="下一步位置">Next move</span>
+              <span class="target" data-zh="物体点">Object point</span>
+              <span class="move" data-zh="可供性点">Affordance point</span>
               <span class="path" data-zh="预测路径">Predicted path</span>
             </span>
           </div>
@@ -178,7 +176,6 @@
         <div class="wrap narrow">
           <div class="chapter"><span>01</span><span data-zh="研究问题">Motivation</span></div>
           <h2 data-zh="一个策略能否达到三个专精模型的水平？">Can one policy match three specialists?</h2>
-          <p class="lead" data-zh="G1 看到白色屏幕时要右转，走到黑色座椅旁才停下。Go2 找到红色灭火器箱就可以停下。换到雪地里，目标是一个正在行走的人，Go2 得一路跟上。">G1 turns right at the white screen and stops at the black chair. Go2 stops when it reaches the red fire extinguisher box. Out in the snow, its target is a person walking away, so Go2 has to keep moving.</p>
           <p class="lead" data-zh="从同一个监督微调模型出发，我们用强化学习分别训练了一个多任务策略和三个单任务策略。在三项代表性测试中，多任务策略的成功率都低于对应的单任务策略。于是我们让三个专精模型共同指导一个学生，这就是 ConfluxNav 的训练思路。">Starting from the same supervised model, we trained one policy jointly on all three tasks and a separate specialist for each task using reinforcement learning. The joint policy fell behind its specialist on each of the three benchmarks. In ConfluxNav, we put those specialists to work as teachers for a single student.</p>
         </div>
         <figure class="teaser wrap" id="teaser">
@@ -258,10 +255,18 @@
           </table>
         </div>
         <p class="note" id="difference"></p>
-        <div class="latency">
+        <div class="latency" id="latency">
           <div>
             <h3 data-zh="一次导航决策需要多久？">How long does one decision take?</h3>
             <p data-zh="在 R2R 上，全景 4B 模型的成功率为 79.5%，每次调用平均耗时 153 毫秒。换成全景 0.8B 模型，耗时降至 71 毫秒，成功率为 74.0%。">On R2R, the panoramic 4B model reaches 79.5% success with a mean of 153 ms per call. The panoramic 0.8B model takes 71 ms and reaches 74.0% success.</p>
+            <dl class="latency-setup">
+              <dt data-zh="计时范围">Timing</dt>
+              <dd data-zh="从输入 RGB 图像到完成动作解析">From RGB input to the parsed action</dd>
+              <dt data-zh="测试设置">Evaluation</dt>
+              <dd data-zh="在 R2R val-unseen 上闭环运行 10 个回合，批大小为 1">10 closed-loop episodes on <span>R2R val-unseen</span> with batch size 1</dd>
+              <dt data-zh="硬件配置">Hardware</dt>
+              <dd data-zh="每种方法独占一张 NVIDIA RTX PRO 5000 Blackwell 显卡">One dedicated <span>NVIDIA RTX PRO 5000</span> Blackwell GPU per method</dd>
+            </dl>
           </div>
           <button class="paper-figure" aria-label="Enlarge R2R success rate and latency per policy call">
             <img loading="lazy" decoding="async" src="assets/fig-9.webp" width="1450" height="884" alt="R2R success rate and latency per policy call">

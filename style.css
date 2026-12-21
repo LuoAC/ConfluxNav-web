@@ -194,6 +194,10 @@ footer a:not(.brand),#copy{color:var(--accent);font-size:14px;font-weight:575;ga
 .benchmark{overflow:hidden;border-radius:15px;border:1px solid var(--line)}
 .latency{display:grid;grid-template-columns:0.9fr 1.36fr;gap:34px;align-items:center;margin-top:38px;padding-top:36px;border-top:1px solid var(--line)}
 .latency p{margin-top:12px}
+.latency-setup{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;margin:18px 0 0;padding-top:15px;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
+.latency-setup dt{color:var(--ink);font-weight:600}
+.latency-setup dd{margin:0;color:var(--mid);text-wrap:balance}
+.latency-setup dd span{white-space:nowrap}
 .latency .paper-figure{padding-top:26px}
 table{width:100%;border-collapse:collapse;font-size:15px;text-align:right;font-variant-numeric:tabular-nums;color:var(--mid)}
 th,td{padding:10px 26px;line-height:1.5}
@@ -310,7 +314,7 @@ dialog.illustration{width:min(96vw,1570px)}
   .label{gap:6px;padding:12px 10px 5px;font-size:14px}
   .command{margin:0 10px 14px;font-size:13.5px}
   .chapters button{padding:8px 9px;font-size:13px}
-  .latency{gap:20px}
+  .latency{grid-template-columns:1fr;gap:4px;margin-top:26px;padding-top:25px}
   .label svg:first-child{width:18px;height:18px}
   .label svg:last-child{width:15px;height:15px}
   .method-panel:not(.wide){display:block}
@@ -344,7 +348,6 @@ dialog.illustration{width:min(96vw,1570px)}
   .paper-figure .circle{width:23px;height:23px;top:2px;right:2px}
   .paper-figure .circle svg{width:13px}
   .teaser figcaption{font-size:14px}
-  .latency{grid-template-columns:1fr;gap:4px;margin-top:26px;padding-top:25px}
   .label svg:last-child{display:none}
   .gallery{gap:9px}
   .inset-key{flex-direction:column;gap:5px}
@@ -447,11 +450,6 @@ dialog.illustration{width:min(96vw,1570px)}
   #language{font-size:12px}
   #language svg{display:none}
   #open-nav{width:30px;margin-right:0}
-}
-@media(max-width:420px){
-  .actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:94%;margin-inline:auto;gap:7px}
-  .btn{padding-inline:4px;gap:5px;white-space:nowrap}
-  #arxiv[aria-disabled]{flex-direction:column;gap:3px;padding-inline:4px}
 }
 @media(max-width:385px){
   .chapters button{padding:7px 6px;font-size:11.5px}
