@@ -74,7 +74,6 @@ nav a[aria-current]::after{content:"";position:absolute;height:2.5px;bottom:0;le
 }
 #arxiv[aria-disabled]{cursor:default;gap:7px;padding-inline:14px;background:#f1f3f6;border-color:#dde2e9;box-shadow:none;color:#637185}
 #arxiv small{font-size:11px;font-weight:500;white-space:nowrap}
-#watch svg{width:17px}
 .robot{position:absolute;bottom:19%;z-index:-1;pointer-events:none}
 .robot img{height:100%;width:auto;position:relative;filter:drop-shadow(0 9px 7px #26569b19)}
 .dog{aspect-ratio:1077/1407;left:13%;transform:translateX(-50%);height:min(14vw,204px)}
@@ -374,7 +373,6 @@ dialog.illustration{width:min(96vw,1570px)}
   .authors{font-size:13px;gap:3px .92em}
   .actions{margin-top:137px;gap:9px}
   .btn{font-size:14px;min-width:0;gap:7px;padding:0 17px}
-  .btn svg,#watch svg{width:16px}
   .dog,.humanoid{bottom:91px}
   .dog{height:75px;left:30%}
   .humanoid{height:100px;right:30%}

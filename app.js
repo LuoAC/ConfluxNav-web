@@ -497,11 +497,6 @@ film.addEventListener("play", () => {
 });
 chain.addEventListener("play", () => film.pause());
 filmCover.onclick = () => playFilm();
-$("#watch").onclick = event => {
-  event.preventDefault();
-  $("#film").scrollIntoView({block: "center", behavior: reduced.matches ? "instant" : "smooth"});
-  playFilm();
-};
 // Keep native controls as the fallback when JavaScript is unavailable.
 film.controls = false;
 filmCover.hidden = false;
