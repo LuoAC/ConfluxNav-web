@@ -24,14 +24,13 @@
   <meta property="og:image" content="assets/video.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none' stroke-width='3.3' stroke-linecap='round'%3E%3Cpath d='M4 9C4 21 20 21 20 31' stroke='%232263d0'/%3E%3Cpath d='M20 5V31' stroke='%2300896e'/%3E%3Cpath d='M36 9C36 21 20 21 20 31' stroke='%23c85d1c'/%3E%3Ccircle cx='20' cy='31' r='5' fill='%231e5dd1'/%3E%3C/svg%3E">
   <link rel="preload" href="fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="play" viewBox="0 0 24 24"><path stroke-width="1" fill="currentColor" d="M6 4.7q0-2.4 2.1-1.2L21 11q1.65 1 0 2L8.1 20.5Q6 21.7 6 19.3z"/></symbol>
     <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7.7 5.5v13m8.6-13v13"/></symbol>
-    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4" ry="9.6"/><path d="M2.5 12h19"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
     <symbol id="route" viewBox="0 0 24 24"><path d="M5 16v-2.2a3 3 0 0 1 3-3h6.5a3 3 0 0 0 3-3V3m-4 3.5 4-4 4 4"/><circle cx="5" cy="18.5" r="2.5"/><path d="M13 18h1m4 0h1"/></symbol>
@@ -50,16 +49,15 @@
     <div class="wrap bar">
       <a class="brand" href="#overview"><img width="144" height="24" alt="" src="assets/mark.svg">Conflux<span>Nav</span></a>
       <nav id="nav" aria-label="Main">
-        <a href="#overview" aria-current="location" data-zh="概览">Overview</a>
-        <a href="#demos" data-zh="演示">Demos</a>
-        <a href="#method" data-zh="方法">Method</a>
-        <a href="#results" data-zh="结果">Results</a>
-        <a href="#deployment" data-zh="真机部署">Deployment</a>
-        <a href="#citation" data-zh="引用">Citation</a>
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#demos">Demos</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#deployment">Deployment</a>
+        <a href="#citation">Citation</a>
       </nav>
-      <button id="language"><svg><use href="#globe"/></svg><span lang="zh-Hans">中文</span></button>
       <div class="institutions">
-        <a href="https://www.pku.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Peking University 北京大学">
+        <a href="https://www.pku.edu.cn/" target="_blank" rel="noopener noreferrer" aria-label="Peking University">
           <svg class="pku" viewBox="0 0 284 81" aria-hidden="true"><use href="#pku-logo"/></svg>
         </a>
         <a href="https://www.lightorigins.com/" target="_blank" rel="noopener noreferrer" aria-label="Light Origins">
@@ -77,8 +75,8 @@
           <div class="robot humanoid"><img src="assets/g1.webp" alt="Unitree G1" width="660" height="1651"></div>
           <h1 id="title">
             <span class="wordmark">Conflux<span>Nav</span></span>
-            <span class="subtitle"><span data-zh="通过同策略蒸馏统一 RL 专精模型">Unifying RL Specialists via On-Policy Distillation</span>
-            <span data-zh="实现通用具身导航">for Generalist Embodied Navigation</span></span>
+            <span class="subtitle"><span>Unifying RL Specialists via On-Policy Distillation</span>
+            <span>for Generalist Embodied Navigation</span></span>
           </h1>
           <div class="byline">
             <div class="authors" lang="en">
@@ -98,19 +96,19 @@
               </div>
             </div>
             <div class="affiliations">
-              <span><sup>1</sup><span data-zh="北京大学">Peking University</span></span>
+              <span><sup>1</sup><span>Peking University</span></span>
               <span><sup>2</sup>Light Origins</span>
-              <span><sup>3</sup><span data-zh="中关村学院">Zhongguancun Academy</span></span>
+              <span><sup>3</sup><span>Zhongguancun Academy</span></span>
             </div>
             <div class="credits">
-              <span><sup>*</sup><span data-zh="共同第一作者">Equal contribution</span></span>
-              <span><sup>†</sup><span data-zh="项目负责人">Project Leader</span></span>
-              <span><sup>‡</sup><span data-zh="通讯作者">Corresponding authors</span></span>
+              <span><sup>*</sup><span>Equal contribution</span></span>
+              <span><sup>†</sup><span>Project Leader</span></span>
+              <span><sup>‡</sup><span>Corresponding authors</span></span>
             </div>
           </div>
           <div class="actions">
-            <a class="btn" id="arxiv" data-arxiv-id="" role="link" aria-disabled="true" target="_blank" rel="noopener noreferrer">arXiv<small data-zh="待发布">Coming soon</small></a>
-            <a class="btn" id="watch" href="#film"><svg><use href="#play"/></svg><span data-zh="完整视频">Video</span></a>
+            <a class="btn" id="arxiv" data-arxiv-id="" role="link" aria-disabled="true" target="_blank" rel="noopener noreferrer">arXiv<small>Coming soon</small></a>
+            <a class="btn" id="watch" href="#film"><svg><use href="#play"/></svg><span>Video</span></a>
           </div>
         </div>
       </div>
@@ -118,23 +116,22 @@
         <div class="film-screen">
           <video id="submission" controls playsinline preload="none" width="1280" height="720"
                  aria-label="ConfluxNav project video" poster="assets/film.jpg" src="media/ConfluxNav-720p.mp4">
-            <a href="media/ConfluxNav-720p.mp4" data-zh="观看完整视频">Watch the full video</a>
+            <a href="media/ConfluxNav-720p.mp4">Watch the full video</a>
           </video>
-          <button id="play-film" hidden>
+          <button id="play-film" aria-label="Play full video, 3 minutes 3 seconds" hidden>
             <span class="film-icon"><svg><use href="#play"/></svg></span>
             <span class="duration">03:03</span>
           </button>
         </div>
-        <div class="spoken" lang="zh-Hans" hidden></div>
         <div class="chapters" role="group" aria-label="Video chapters"></div>
       </div>
       <div id="demos" class="wrap" aria-labelledby="demos-title">
         <div class="demo-heading">
-          <h2 id="demos-title" data-zh="三种任务，同一个策略">Three tasks, one policy</h2>
+          <h2 id="demos-title">Three tasks, one policy</h2>
           <div class="demo-controls">
             <div class="switch views" role="group" aria-label="Environment">
-              <button aria-pressed="true"><svg><use href="#camera"/></svg><span data-zh="真机实拍">Real world</span></button>
-              <button aria-pressed="false"><svg><use href="#sim"/></svg><span data-zh="仿真环境">Simulation</span></button>
+              <button aria-pressed="true"><svg><use href="#camera"/></svg><span>Real world</span></button>
+              <button aria-pressed="false"><svg><use href="#sim"/></svg><span>Simulation</span></button>
             </div>
             <button class="circle" id="motion" aria-label="Pause demos"><svg><use href="#pause"/></svg></button>
           </div>
@@ -142,41 +139,41 @@
         <div class="gallery">
           <button class="demo" data-task="instruction">
             <span class="preview"><video muted loop playsinline preload="none" data-poster="media/instruction-dual.jpg" data-preview="media/preview/instruction-dual.mp4"></video><small>G1 · 1×</small></span>
-            <span class="label"><svg><use href="#route"/></svg><span data-zh="指令跟随">Instruction Following</span><svg><use href="#expand"/></svg></span>
-            <span class="command real" data-zh="直走到尽头，在白色屏幕处右转，停在白桌旁的黑色椅子前。">Go straight to the end, turn right at the white screen, and stop at the black chair next to the white table.</span>
-            <span class="command sim" data-zh="走出房间，经过楼梯，进入左边第二条走廊。左转进屋，停在餐桌前。">Walk out of the room and past the stairs. Walk through the second hallway to the left. Turn left and walk into the room. Stop in front of the dining room table.</span>
+            <span class="label"><svg><use href="#route"/></svg><span>Instruction Following</span><svg><use href="#expand"/></svg></span>
+            <span class="command real">Go straight to the end, turn right at the white screen, and stop at the black chair next to the white table.</span>
+            <span class="command sim">Walk out of the room and past the stairs. Walk through the second hallway to the left. Turn left and walk into the room. Stop in front of the dining room table.</span>
           </button>
           <button class="demo" data-task="object">
             <span class="preview"><video muted loop playsinline preload="none" data-poster="media/object-dual.jpg" data-preview="media/preview/object-dual.mp4"></video><small>Go2 · 2×</small></span>
-            <span class="label"><svg><use href="#box"/></svg><span data-zh="物体导航">Object Navigation</span><svg><use href="#expand"/></svg></span>
-            <span class="command real" data-zh="转身，走到身后的红色灭火器箱前。">Turn around and go to the red fire extinguisher box behind you.</span>
-            <span class="command sim" data-zh="找到健身车。">Find the exercise bike.</span>
+            <span class="label"><svg><use href="#box"/></svg><span>Object Navigation</span><svg><use href="#expand"/></svg></span>
+            <span class="command real">Turn around and go to the red fire extinguisher box behind you.</span>
+            <span class="command sim">Find the exercise bike.</span>
           </button>
           <button class="demo" data-task="tracking">
             <span class="preview"><video muted loop playsinline preload="none" data-poster="media/tracking-dual.jpg" data-preview="media/preview/tracking-dual.mp4"></video><small>Go2 · 2×</small></span>
-            <span class="label"><svg><use href="#track"/></svg><span data-zh="视觉跟踪">Visual Tracking</span><svg><use href="#expand"/></svg></span>
-            <span class="command real" data-zh="跟随穿黑色羽绒服和黑色长裤的人。">Follow the person in the black down jacket and black trousers.</span>
-            <span class="command sim" data-zh="跟随穿黑色皮夹克和黑色长裤的人。">Go after the person with a black leather jacket and black pants.</span>
+            <span class="label"><svg><use href="#track"/></svg><span>Visual Tracking</span><svg><use href="#expand"/></svg></span>
+            <span class="command real">Follow the person in the black down jacket and black trousers.</span>
+            <span class="command sim">Go after the person with a black leather jacket and black pants.</span>
           </button>
         </div>
         <div class="dots" role="group" aria-label="Tasks"><button aria-pressed="true" aria-label="Instruction following"></button><button aria-pressed="false" aria-label="Object navigation"></button><button aria-pressed="false" aria-label="Visual tracking"></button></div>
         <div class="demo-caption" aria-live="polite">
           <div class="inset-key">
-            <span data-zh="左上角为机器人视角">Robot camera in the upper left</span>
+            <span>Robot camera in the upper left</span>
             <span class="legend">
-              <span class="target" data-zh="物体点">Object point</span>
-              <span class="move" data-zh="可供性点">Affordance point</span>
-              <span class="path" data-zh="预测路径">Predicted path</span>
+              <span class="target">Object point</span>
+              <span class="move">Affordance point</span>
+              <span class="path">Predicted path</span>
             </span>
           </div>
-          <span class="sim-caption" data-zh="点开任一演示，可同时观看机器人视角和俯视地图。">Open a demo to see the robot’s view alongside its route on the map.</span>
+          <span class="sim-caption">Open a demo to see the robot’s view alongside its route on the map.</span>
         </div>
       </div>
       <div class="story block">
         <div class="wrap narrow">
-          <div class="chapter"><span>01</span><span data-zh="研究问题">Motivation</span></div>
-          <h2 data-zh="一个策略能否达到三个专精模型的水平？">Can one policy match three specialists?</h2>
-          <p class="lead" data-zh="从同一个监督微调模型出发，我们用强化学习分别训练了一个多任务策略和三个单任务策略。在三项代表性测试中，多任务策略的成功率都低于对应的单任务策略。于是我们让三个专精模型共同指导一个学生，这就是 ConfluxNav 的训练思路。">Starting from the same supervised model, we trained one policy jointly on all three tasks and a separate specialist for each task using reinforcement learning. The joint policy fell behind its specialist on each of the three benchmarks. In ConfluxNav, we put those specialists to work as teachers for a single student.</p>
+          <div class="chapter"><span>01</span><span>Motivation</span></div>
+          <h2>Can one policy match three specialists?</h2>
+          <p class="lead">Starting from the same supervised model, we trained one policy jointly on all three tasks and a separate specialist for each task using reinforcement learning. The joint policy fell behind its specialist on each of the three benchmarks. In ConfluxNav, we put those specialists to work as teachers for a single student.</p>
         </div>
         <figure class="teaser wrap" id="teaser">
           <button class="paper-figure" aria-label="Enlarge ConfluxNav at a glance">
@@ -184,7 +181,7 @@
             <span class="circle"><svg><use href="#expand"/></svg></span>
           </button>
           <figcaption>
-            <span data-zh="左上展示三个训练阶段，左下的折线图对比各阶段的成功率。雷达图对比六种方法在十项基准上的成功率，缺口表示该方法未报告相应结果。右侧展示同一策略如何在 Go2 和 G1 上执行三类任务。">The left panels show the three training stages and how success rates change at each stage. The radar chart compares six methods across ten benchmarks. Gaps indicate unreported results. On the right, the same policy guides Go2 and G1 through all three tasks.</span>
+            <span>The left panels show the three training stages and how success rates change at each stage. The radar chart compares six methods across ten benchmarks. Gaps indicate unreported results. On the right, the same policy guides Go2 and G1 through all three tasks.</span>
           </figcaption>
         </figure>
       </div>
@@ -192,26 +189,26 @@
 
     <section id="method" class="tint block">
       <div class="wrap narrow">
-        <div class="chapter"><span>02</span><span data-zh="训练方法">Method</span></div>
-        <h2 data-zh="学生自己走，教师沿途打分">The student navigates. The specialists score its decisions.</h2>
-        <p class="lead" data-zh="如果学生提前转了弯，它看到的场景就会偏离示范路线。通过多教师同策略蒸馏（MOPD），对应任务的教师会根据学生此刻看到的画面，评估它做出的选择。">If the student turns too early, its camera sees a different scene from the demonstration. With multi-teacher on-policy distillation (MOPD), the specialist for that task evaluates the student’s choices from the scene the student actually sees.</p>
+        <div class="chapter"><span>02</span><span>Method</span></div>
+        <h2>The student navigates. The specialists score its decisions.</h2>
+        <p class="lead">If the student turns too early, its camera sees a different scene from the demonstration. With multi-teacher on-policy distillation (MOPD), the specialist for that task evaluates the student’s choices from the scene the student actually sees.</p>
         <div class="steps" role="group" aria-label="Training stage">
-          <button aria-pressed="true"><span>A</span><b data-zh="监督微调">Supervised fine-tuning</b></button>
-          <button aria-pressed="false"><span>B</span><b data-zh="专精模型强化学习">Specialist RL</b></button>
-          <button aria-pressed="false"><span>C</span><b data-zh="多教师同策略蒸馏">On-policy distillation</b></button>
+          <button aria-pressed="true"><span>A</span><b>Supervised fine-tuning</b></button>
+          <button aria-pressed="false"><span>B</span><b>Specialist RL</b></button>
+          <button aria-pressed="false"><span>C</span><b>On-policy distillation</b></button>
         </div>
         <div class="method-panel">
           <div class="step-text">
-            <h3 data-zh="用七个词元表达一次决策">Seven tokens for a navigation decision</h3>
-            <p data-zh="我们用示范数据对 Qwen3.5 进行微调。模型根据指令和历史 RGB 图像，预测下一步可以前往的位置和可见目标的位置。四个坐标词元表示这两个点，另外三个动作词元解码为未来一秒内的十个路径点。">We fine-tune Qwen3.5 on demonstrations. Given an instruction and past RGB frames, it uses four coordinate tokens to point to the next move and the visible goal. Three action tokens then decode into ten waypoints for the next second.</p>
+            <h3>Seven tokens for a navigation decision</h3>
+            <p>We fine-tune Qwen3.5 on demonstrations. Given an instruction and past RGB frames, it uses four coordinate tokens to point to the next move and the visible goal. Three action tokens then decode into ten waypoints for the next second.</p>
           </div>
           <div class="step-text" hidden>
-            <h3 data-zh="为每类任务训练一个专精模型">One specialist per task</h3>
-            <p data-zh="从同一个监督微调模型出发，针对每类任务分别进行在线强化学习。从相同起点采样八条轨迹，按各任务的终局奖励比较轨迹。模型用组相对策略优化（GRPO）提高产生较高回报的决策的概率。">Three copies of the supervised policy learn independently in simulation. For each task instance, the agent tries eight trajectories from the same starting point. Group relative policy optimization (GRPO) reinforces decisions associated with above-average returns under that task’s reward.</p>
+            <h3>One specialist per task</h3>
+            <p>Three copies of the supervised policy learn independently in simulation. For each task instance, the agent tries eight trajectories from the same starting point. Group relative policy optimization (GRPO) reinforces decisions associated with above-average returns under that task’s reward.</p>
           </div>
           <div class="step-text" hidden>
-            <h3 data-zh="让教师评估学生自己的轨迹">The student chooses the route</h3>
-            <p data-zh="学生按自己的策略行动。每个被选中的决策都由对应任务的冻结教师逐词元打分。教师与学生对同一词元的对数概率之差决定更新方向。三位教师可以指导 4B、2B 和 0.8B 三种规模的学生，无需为三类任务设计统一的奖励函数。">The student acts in the simulator. At selected decisions, the frozen specialist for that task scores each token the student sampled. The difference between teacher and student log probabilities guides the update. The same three teachers supervise 4B, 2B, and 0.8B students without a joint reward function.</p>
+            <h3>The student chooses the route</h3>
+            <p>The student acts in the simulator. At selected decisions, the frozen specialist for that task scores each token the student sampled. The difference between teacher and student log probabilities guides the update. The same three teachers supervise 4B, 2B, and 0.8B students without a joint reward function.</p>
           </div>
           <button class="diagram" aria-label="Enlarge action representation">
             <img loading="lazy" src="assets/fig-2.webp" alt="RGB history and an instruction become two points and ten waypoints.">
@@ -223,49 +220,49 @@
 
     <section id="results" class="block">
       <div class="wrap narrow">
-        <div class="chapter"><span>03</span><span data-zh="实验结果">Results</span></div>
-        <h2 data-zh="4B 学生与三位教师的平均成功率仅差 0.2 个百分点">The 4B student comes within 0.2% of its teachers</h2>
-        <p class="lead" data-zh="使用全景 RGB 输入，三位教师各做一项任务，平均成功率为 76.0%。同一个 4B 学生完成三项测试，平均成功率为 75.8%。把学生缩小到 2B 和 0.8B，蒸馏仍比同规模的多任务强化学习分别高出 1.1 和 3.1 个百分点。">With panoramic RGB input, the three specialists averaged 76.0% success, each on its own task. A single 4B student averaged 75.8% across all three. The smaller students also beat multi-task RL at the same model size, by 1.1 percentage points at 2B and 3.1 points at 0.8B.</p>
+        <div class="chapter"><span>03</span><span>Results</span></div>
+        <h2>The 4B student comes within 0.2% of its teachers</h2>
+        <p class="lead">With panoramic RGB input, the three specialists averaged 76.0% success, each on its own task. A single 4B student averaged 75.8% across all three. The smaller students also beat multi-task RL at the same model size, by 1.1 percentage points at 2B and 3.1 points at 0.8B.</p>
         <div class="results-head">
-          <h3 data-zh="三项基准的平均成功率">Mean success rate</h3>
+          <h3>Mean success rate</h3>
           <div class="switch sizes" role="group" aria-label="Model size">
             <button aria-pressed="true">4B</button><button aria-pressed="false">2B</button><button aria-pressed="false">0.8B</button>
           </div>
         </div>
         <div class="chart" aria-live="polite">
-          <div class="bar-row"><span data-zh="监督微调">Supervised fine-tuning</span><i><b style="width:63.3%"></b></i><strong>63.3%</strong></div>
-          <div class="bar-row"><span data-zh="多任务强化学习">Multi-task RL</span><i><b style="width:74.2%"></b></i><strong>74.2%</strong></div>
+          <div class="bar-row"><span>Supervised fine-tuning</span><i><b style="width:63.3%"></b></i><strong>63.3%</strong></div>
+          <div class="bar-row"><span>Multi-task RL</span><i><b style="width:74.2%"></b></i><strong>74.2%</strong></div>
           <div class="bar-row featured"><span>ConfluxNav</span><i><b style="width:75.8%"></b></i><strong>75.8%</strong></div>
-          <div class="bar-row"><span data-zh="三位 4B 教师">4B specialists</span><i><b style="width:76%"></b></i><strong>76.0%</strong></div>
+          <div class="bar-row"><span>4B specialists</span><i><b style="width:76%"></b></i><strong>76.0%</strong></div>
         </div>
-        <p class="note" data-zh="取 R2R、MP3D 与 EVT-Bench DT 的算术平均值。教师一行使用三个独立的 4B 专精模型在各自任务上的成绩。">Average over R2R, MP3D, and EVT-Bench DT. The specialists’ score combines three separate 4B teachers, each evaluated on its own task.</p>
+        <p class="note">Average over R2R, MP3D, and EVT-Bench DT. The specialists’ score combines three separate 4B teachers, each evaluated on its own task.</p>
         <p class="note" id="gains" aria-live="polite"></p>
         <div class="results-head benchmark-head">
-          <h3 data-zh="十项基准的成功率">Success on ten benchmarks</h3>
+          <h3>Success on ten benchmarks</h3>
           <div class="switch compare" role="group" aria-label="Comparison">
-            <button aria-pressed="true" data-zh="已有方法最佳值">Best prior results</button>
-            <button aria-pressed="false" data-zh="4B 教师">4B teachers</button>
+            <button aria-pressed="true">Best prior results</button>
+            <button aria-pressed="false">4B teachers</button>
           </div>
         </div>
         <p class="finding" id="finding" aria-live="polite"></p>
         <div class="benchmark">
           <table aria-describedby="difference">
-            <thead><tr><th data-zh="基准">Benchmark</th><th id="reference">Best prior</th><th id="student">4B student</th><th data-zh="差值（百分点）">Δ (pp)</th></tr></thead>
+            <thead><tr><th>Benchmark</th><th id="reference">Best prior</th><th id="student">4B student</th><th>Δ (pp)</th></tr></thead>
             <tbody></tbody>
           </table>
         </div>
         <p class="note" id="difference"></p>
         <div class="latency" id="latency">
           <div>
-            <h3 data-zh="一次导航决策需要多久？">How long does one decision take?</h3>
-            <p data-zh="在 R2R 上，全景 4B 模型的成功率为 79.5%，每次调用平均耗时 153 毫秒。换成全景 0.8B 模型，耗时降至 71 毫秒，成功率为 74.0%。">On R2R, the panoramic 4B model reaches 79.5% success with a mean of 153 ms per call. The panoramic 0.8B model takes 71 ms and reaches 74.0% success.</p>
+            <h3>How long does one decision take?</h3>
+            <p>On R2R, the panoramic 4B model reaches 79.5% success with a mean of 153 ms per call. The panoramic 0.8B model takes 71 ms and reaches 74.0% success.</p>
             <dl class="latency-setup">
-              <dt data-zh="计时范围">Timing</dt>
-              <dd data-zh="从输入 RGB 图像到完成动作解析">From RGB input to the parsed action</dd>
-              <dt data-zh="测试设置">Evaluation</dt>
-              <dd data-zh="在 R2R val-unseen 上闭环运行 10 个回合，批大小为 1">10 closed-loop episodes on <span>R2R val-unseen</span> with batch size 1</dd>
-              <dt data-zh="硬件配置">Hardware</dt>
-              <dd data-zh="每种方法独占一张 NVIDIA RTX PRO 5000 Blackwell 显卡">One dedicated <span>NVIDIA RTX PRO 5000</span> Blackwell GPU per method</dd>
+              <dt>Timing</dt>
+              <dd>From RGB input to the parsed action</dd>
+              <dt>Evaluation</dt>
+              <dd>10 closed-loop episodes on <span>R2R val-unseen</span> with batch size 1</dd>
+              <dt>Hardware</dt>
+              <dd>One dedicated <span>NVIDIA RTX PRO 5000</span> Blackwell GPU per method</dd>
             </dl>
           </div>
           <button class="paper-figure" aria-label="Enlarge R2R success rate and latency per policy call">
@@ -278,9 +275,9 @@
 
     <section class="block tint" id="deployment">
       <div class="wrap narrow">
-        <div class="chapter"><span>04</span><span data-zh="真机部署">Deployment</span></div>
-        <h2 data-zh="G1 和 Go2 共用一个 4B 策略">One 4B policy for the G1 and Go2</h2>
-        <p class="lead" data-zh="G1 人形机器人和 Go2 四足机器人各用一台单目 RGB 相机，在室内外按指令行走、寻找物体和跟踪目标。小窗展示机器人的视角和预测路径。">The G1 humanoid and Go2 quadruped each use a single RGB camera to follow directions, find objects and track moving targets. Each inset shows the robot’s view and predicted path.</p>
+        <div class="chapter"><span>04</span><span>Deployment</span></div>
+        <h2>One 4B policy for the G1 and Go2</h2>
+        <p class="lead">The G1 humanoid and Go2 quadruped each use a single RGB camera to follow directions, find objects and track moving targets. Each inset shows the robot’s view and predicted path.</p>
         <div id="field-runs"></div>
         <template id="run-row">
           <section class="run-row">
@@ -307,20 +304,20 @@
           </button>
         </template>
         <div class="chain-heading">
-          <h3 data-zh="当跟踪目标也变成了机器人">When the target is another robot</h3>
-          <p data-zh="训练时，策略只跟踪过人。这里，G1 跟随穿棕色毛衣的行人，Go2 则跟随 G1。">The policy learned to track people. Here, G1 follows the person in the brown sweater while Go2 follows G1.</p>
+          <h3>When the target is another robot</h3>
+          <p>The policy learned to track people. Here, G1 follows the person in the brown sweater while Go2 follows G1.</p>
         </div>
         <video class="chain" aria-label="Go2 following G1 while G1 tracks a person, at twice real-time speed" controls playsinline loop muted preload="none" data-poster="media/chain.jpg" src="media/chain.mp4"></video>
-        <p class="chain-caption" data-zh="对照两个小窗里的红点。左上角是 Go2 看到的 G1，右上角是 G1 看到的行人。">Watch the red dots in the two insets. Go2 tracks G1 in the upper left, while G1 tracks the person in the upper right.</p>
+        <p class="chain-caption">Watch the red dots in the two insets. Go2 tracks G1 in the upper left, while G1 tracks the person in the upper right.</p>
       </div>
     </section>
 
     <section id="citation" class="block">
       <div class="wrap narrow">
-        <h2 data-zh="引用">Citation</h2>
+        <h2>Citation</h2>
         <div class="bib">
           <div><strong>BibTeX</strong>
-          <button id="copy" aria-live="polite"><svg><use href="#copy-icon"/></svg><span data-zh="复制">Copy</span></button></div>
+          <button id="copy" aria-live="polite"><svg><use href="#copy-icon"/></svg><span>Copy</span></button></div>
           <pre><code id="bibtex">@misc{luo2026confluxnav,
   title  = {{ConfluxNav}: Unifying {RL} Specialists via On-Policy Distillation
             for Generalist Embodied Navigation},
@@ -336,14 +333,14 @@
   </main>
   <footer class="wrap">
     <a class="brand" href="#overview"><img src="assets/mark.svg" width="144" height="24" alt="">Conflux<span>Nav</span></a>
-    <a href="#overview"><span data-zh="返回顶部">Back to top</span><svg><use href="#arrow"/></svg></a>
+    <a href="#overview"><span>Back to top</span><svg><use href="#arrow"/></svg></a>
   </footer>
 
   <dialog id="viewer" aria-labelledby="viewer-title">
     <div class="viewer-head"><h3 id="viewer-title"></h3><button aria-label="Close" class="circle close"><svg><use href="#close"/></svg></button></div>
     <div class="player">
       <video controls playsinline preload="none"></video>
-      <a class="open-figure" target="_blank" rel="noopener" hidden><img alt=""></a>
+      <a class="open-figure" title="Open at full resolution" target="_blank" rel="noopener" hidden><img alt=""></a>
     </div>
     <div class="clip-details" hidden><div class="clip-switch"></div><div><p></p><p class="map-key" hidden></p></div></div>
     <div class="run-details" hidden>
