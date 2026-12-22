@@ -19,18 +19,6 @@ const navLinks = all("nav a");
 const menu = $("#open-nav");
 const setIcon = (button, icon) => $("use", button).setAttribute("href", "#" + icon);
 
-// Enable the arXiv link only once the manuscript has a public identifier.
-const arxiv = $("#arxiv");
-const arxivId = arxiv.dataset.arxivId.trim();
-if (/^\d{4}\.\d{5}(?:v[1-9]\d*)?$/.test(arxivId)) {
-  arxiv.href = "https://arxiv.org/abs/" + arxivId;
-  arxiv.removeAttribute("aria-disabled");
-  $("small", arxiv).hidden = true;
-  const bib = $("#bibtex");
-  bib.textContent = bib.textContent.replace("note   = {Preprint}",
-    "eprint = {" + arxivId + "},\n  archivePrefix = {arXiv},\n  url    = {" + arxiv.href + "}");
-}
-
 function showMenu(visible) {
   menu.setAttribute("aria-expanded", visible);
   nav.classList.toggle("visible", visible);
